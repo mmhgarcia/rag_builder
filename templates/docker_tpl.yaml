@@ -1,0 +1,23 @@
+version: '3.8'
+
+services:
+  # Base de datos vectorial persistente
+  chromadb:
+    image: chromadb/chroma:latest
+    volumes:
+      - ./data/vector_db:/chroma/chroma
+    ports:
+      - "8000:8000"
+    environment:
+      - IS_PERSISTENT=TRUE
+      - ANONYMIZED_TELEMETRY=FALSE
+
+  # Panel de administración (Opcional para inspeccionar datos)
+  rag_api:
+    build: .
+    ports:
+      - "8080:8080"
+    env_file:
+      - .env
+    depends_on:
+      - chromadb

@@ -1,0 +1,14 @@
+# Dependencias Maestras Corregidas (V4.1)
+pyyaml
+python-dotenv
+fpdf2
+langchain==0.3.0
+langchain-community==0.3.0
+langchain-openai
+langchain-ollama
+chromadb
+pymupdf
+rank_bm25
+langchain-core==0.3.0
+langchain-text-splitters==0.3.0
+langchain-google-genai

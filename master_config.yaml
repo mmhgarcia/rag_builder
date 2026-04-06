@@ -1,0 +1,7 @@
+db: chroma
+llm: ollama
+project_name: natura_rag
+standards:
+  chunk_overlap: 200
+  chunk_size: 1000
+  prompt_mandatory: "Utiliza únicamente el contexto proporcionado..."

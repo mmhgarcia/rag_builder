@@ -1,0 +1,49 @@
+# Entornos Virtuales
+.venv_master/
+.venv_tool/
+venv/
+env/
+.env
+
+# Archivos de caché de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribuciones y paquetes
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Archivos específicos de Sistemas Operativos
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Entornos de desarrollo y editores (IDEs)
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Bases de Datos Vectoriales y temporales
+data/vector_db/
+vector_db/
+*.sqlite3
+
+# Proyectos RAG generados por el builder (opcional)
+version_*/
